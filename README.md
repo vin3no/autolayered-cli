@@ -43,3 +43,8 @@ MIT
 - [CERN Zenodo Dataset](https://zenodo.org/records/24798507)
 - [Telegram Bot](https://t.me/AutoLayeredCheckBot)
 
+
+## Published Security Research
+- [Dev.to: Auditing 500+ Production Websites](https://dev.to/autolayered/what-we-found-auditing-500-production-websites-for-unpinned-third-party-scripts-cisa-kev-exposure-3f5f)
+- [Hashnode: Auditing 500+ Production Websites](https://autolayered.hashnode.dev/what-we-found-auditing-500-production-websites-for-unpinned-third-party-scripts-cisa-kev-exposure)
+
