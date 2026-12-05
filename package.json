@@ -1,0 +1,33 @@
+{
+  "name": "autolayered-cli",
+  "version": "1.0.2",
+  "description": "Zero-dependency CLI to inspect website safety scores, hosting tech stacks, live CISA-KEV / NVD CVEs, and third-party script integrity via AutoLayered Edge.",
+  "bin": {
+    "autolayered": "bin/cli.js"
+  },
+  "keywords": [
+    "security",
+    "cve",
+    "cisa-kev",
+    "tech-stack",
+    "website-safety",
+    "sri",
+    "supply-chain",
+    "devops",
+    "audit",
+    "cli"
+  ],
+  "homepage": "https://autolayered.com",
+  "bugs": {
+    "url": "https://autolayered.com/directory"
+  },
+  "author": "AutoLayered <founder@autolayered.com> (https://autolayered.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vin3no/autolayered-cli.git"
+  }
+}
